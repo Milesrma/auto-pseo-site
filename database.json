@@ -5107,5 +5107,37 @@
     "verdict": "Building a local RTX 4070 Super rig in India costs roughly $750 (\u20b962,000+) upfront with $0.07/hr power versus renting offshore cloud GPUs at $0.40/hr. The local hardware investment breaks even against cloud rental costs after 2,272 hours.",
     "affiliate_query": "NVIDIA GeForce RTX 4070 Super 12GB India",
     "reddit_reply": "Due to high import duties and cloud transfer latencies in India, setting up a local GPU rig often makes financial sense if you train models daily. A local RTX 4070 Super build costs $750 upfront with $0.07/hr power, breaking even after 2,272 hours of compute."
+  },
+  {
+    "slug": "rtx-4090-vs-5090-hardware-cost-and-ai-inference-calculator",
+    "title": "RTX 4090 vs RTX 5090 Flagship GPU Cost & AI Calculator",
+    "source_url": "https://www.google.com/search?q=rtx%204090%20vs%205090",
+    "source_question": "rtx 4090 vs 5090",
+    "item_a": "NVIDIA GeForce RTX 5090 32GB",
+    "item_b": "RunPod NVIDIA H100 80GB",
+    "hw_upfront_cost": 2499.0,
+    "cost_a_per_hr": 0.12,
+    "cost_b_per_hr": 3.79,
+    "speed_multiplier": 1.4,
+    "vram_gb_needed": 32,
+    "verdict": "The RTX 5090 offers bleeding-edge local compute and expanded VRAM, making it a powerhouse for local model training. Cloud H100 rentals remain faster for enterprise scale, but local 5090 ownership breaks even in roughly 750 heavy usage hours.",
+    "affiliate_query": "NVIDIA GeForce RTX 5090 32GB GPU",
+    "reddit_reply": "Upgrading to the RTX 5090 gives you unmatched consumer VRAM and raw compute performance for local workflows. Check out a hardware vs cloud break-even calculator to see how quickly local ownership beats hourly rental rates."
+  },
+  {
+    "slug": "rtx-5090-vs-5080-hardware-cost-and-ai-inference-calculator",
+    "title": "RTX 5090 vs RTX 5080 Workstation Cost & ROI Calculator",
+    "source_url": "https://www.google.com/search?q=rtx%205090%20vs%205080",
+    "source_question": "rtx 5090 vs 5080",
+    "item_a": "NVIDIA GeForce RTX 5080 16GB",
+    "item_b": "RunPod NVIDIA A100 80GB",
+    "hw_upfront_cost": 1199.0,
+    "cost_a_per_hr": 0.07,
+    "cost_b_per_hr": 1.89,
+    "speed_multiplier": 1.3,
+    "vram_gb_needed": 16,
+    "verdict": "The RTX 5080 provides a budget-friendlier entry point for mainstream gaming and moderate inference, though 16GB limits larger models. Renting cloud instances makes sense for burst training, but the 5080 pays for itself within 700 hours of local use.",
+    "affiliate_query": "NVIDIA GeForce RTX 5080 16GB GPU",
+    "reddit_reply": "The RTX 5080 is great if you want high frame rates and standard AI inference without paying flagship prices. You can use an interactive ROI calculator to weigh local hardware costs against cloud rentals."
   }
 ]
