@@ -5309,5 +5309,21 @@
     "affiliate_query": "NVIDIA GeForce RTX 4090 24GB GDDR6X",
     "reddit_reply": "The RTX 5070's 12GB limit heavily bottlenecks fine-tuning and running large-context models locally, making the 24GB RTX 4090 far more capable long-term. Against renting an L40S or A100 when you hit memory errors, the 4090 breaks even in roughly 2,100 hours\u2014test your specific batch size and parameter count on our calculator.",
     "break_even_hours": 2182
+  },
+  {
+    "slug": "rtx-4090-vs-rtx-5090-deep-learning-and-ai-workstation-calculator",
+    "title": "RTX 4090 vs RTX 5090: Deep Learning & AI Workstation Cost Calculator",
+    "source_url": "https://www.google.com/search?q=rtx%204090%20vs%205090",
+    "source_question": "rtx 4090 vs 5090",
+    "item_a": "NVIDIA GeForce RTX 4090 24GB",
+    "item_b": "NVIDIA GeForce RTX 5090 32GB",
+    "hw_upfront_cost": 1850.0,
+    "cost_a_per_hr": 0.09,
+    "cost_b_per_hr": 0.14,
+    "speed_multiplier": 1.6,
+    "vram_gb_needed": 32,
+    "verdict": "Upgrading to the RTX 5090 provides an extra 8GB of VRAM and massive tensor core gains, justifying its steeper upfront cost for professional AI researchers. Heavy local fine-tuning workloads will recoup the price difference within months.",
+    "affiliate_query": "NVIDIA GeForce RTX 5090 32GB",
+    "reddit_reply": "The RTX 5090's 32GB VRAM upgrade is a game-changer for local LLM fine-tuning and heavy generative AI pipelines. Check out our free workstation cost calculator to analyze your break-even timeline against renting cloud clusters."
   }
 ]
