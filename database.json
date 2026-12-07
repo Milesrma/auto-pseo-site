@@ -5421,5 +5421,21 @@
     "verdict": "Modern 1440p gaming titles easily consume 12GB to 16GB of VRAM with high texture packs enabled. Buying a local 16GB card provides better latency and long-term savings than paying monthly cloud gaming subscription fees past 18 months.",
     "affiliate_query": "NVIDIA GeForce RTX 5070 16GB GPU",
     "reddit_reply": "For high-refresh 1440p gaming today, 16GB of VRAM is the sweet spot to avoid stuttering in modern ports. Check out this free hardware cost calculator to see whether building local or renting cloud gaming makes financial sense."
+  },
+  {
+    "slug": "how-much-vram-for-gta-6-pc-hardware-vs-cloud-gaming",
+    "title": "GTA 6 VRAM Requirements: PC Hardware vs Cloud Gaming Cost Calculator",
+    "source_url": "https://www.google.com/search?q=how%20much%20vram%20for%20gta%206",
+    "source_question": "how much vram for gta 6",
+    "item_a": "NVIDIA GeForce RTX 4080 Super 16GB",
+    "item_b": "GeForce NOW Ultimate Cloud Rig",
+    "hw_upfront_cost": 999.0,
+    "cost_a_per_hr": 0.06,
+    "cost_b_per_hr": 0.5,
+    "speed_multiplier": 1.0,
+    "vram_gb_needed": 16,
+    "verdict": "Targeting high settings for next-gen titles requires at least 16GB of VRAM to avoid streaming bottlenecks. Purchasing a dedicated GPU breaks even against cloud gaming subscription fees after roughly 2,270 hours of gameplay.",
+    "affiliate_query": "NVIDIA GeForce RTX 4080 Super 16GB GDDR6X",
+    "reddit_reply": "While exact final requirements vary, modern AAA open-world titles targeting max settings will comfortably demand 16GB+ of VRAM. Buying an RTX 4080 Super breaks even against continuous cloud gaming subscription costs after about 2,270 hours."
   }
 ]
