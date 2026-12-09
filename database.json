@@ -5437,5 +5437,21 @@
     "verdict": "Targeting high settings for next-gen titles requires at least 16GB of VRAM to avoid streaming bottlenecks. Purchasing a dedicated GPU breaks even against cloud gaming subscription fees after roughly 2,270 hours of gameplay.",
     "affiliate_query": "NVIDIA GeForce RTX 4080 Super 16GB GDDR6X",
     "reddit_reply": "While exact final requirements vary, modern AAA open-world titles targeting max settings will comfortably demand 16GB+ of VRAM. Buying an RTX 4080 Super breaks even against continuous cloud gaming subscription costs after about 2,270 hours."
+  },
+  {
+    "slug": "how-much-vram-for-gta-6-pc-hardware-vs-cloud-calculator",
+    "title": "GTA 6 PC VRAM Requirements & GPU Cost Calculator",
+    "source_url": "https://www.google.com/search?q=how%20much%20vram%20for%20gta%206",
+    "source_question": "how much vram for gta 6",
+    "item_a": "NVIDIA GeForce RTX 4070 Ti Super 16GB",
+    "item_b": "GeForce NOW Ultimate Cloud Rig",
+    "hw_upfront_cost": 799.0,
+    "cost_a_per_hr": 0.06,
+    "cost_b_per_hr": 1.0,
+    "speed_multiplier": 1.0,
+    "vram_gb_needed": 16,
+    "verdict": "Open-world titles like GTA 6 are expected to demand robust VRAM buffers, making 16GB cards like the RTX 4070 Ti Super a smart investment. Upfront hardware purchase beats hourly cloud gaming fees if you log more than 800 hours of gameplay.",
+    "affiliate_query": "NVIDIA GeForce RTX 4070 Ti Super 16GB",
+    "reddit_reply": "Given how massive open-world titles are scaling, aiming for a 16GB VRAM card is your safest bet for GTA 6 on PC. You can estimate your exact hardware amortization and cloud streaming break-even points with this free calculator."
   }
 ]
