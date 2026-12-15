@@ -6121,5 +6121,37 @@
       "Local NVMe Speeds",
       "No Hourly Invoicing"
     ]
+  },
+  {
+    "slug": "qwen-3-8-27b-vram-calculator-rtx-4090-vs-cloud-a100",
+    "title": "Qwen 3.8 27B VRAM Calculator: RTX 4090 vs Cloud A100 Cost",
+    "source_url": "https://www.google.com/search?q=how%20much%20vram%20for%20qwen%203.8%2027b",
+    "source_question": "how much vram for qwen 3.8 27b",
+    "item_a": "NVIDIA GeForce RTX 4090 24GB",
+    "item_b": "RunPod NVIDIA A100 80GB",
+    "hw_upfront_cost": 1799.0,
+    "cost_a_per_hr": 0.08,
+    "cost_b_per_hr": 1.89,
+    "speed_multiplier": 1.4,
+    "vram_gb_needed": 32,
+    "verdict": "Running Qwen 3.8 27B locally on an RTX 4090 requires quantization, while renting an A100 offers full precision. You break even on the $1,799 hardware investment after approximately 980 hours of active cloud rental.",
+    "affiliate_query": "NVIDIA GeForce RTX 4090 24GB GDDR6X GPU",
+    "reddit_reply": "To comfortably run Qwen 3.8 27B, you need at least 32GB of VRAM for unquantized weights or a quantized model fitting into a single 24GB card. Check out this free break-even calculator to compare local RTX 4090 power costs against cloud A100 rentals."
+  },
+  {
+    "slug": "gta-6-pc-vram-requirements-rtx-4090-vs-cloud-pc",
+    "title": "GTA 6 VRAM Requirements: RTX 4090 vs Cloud Gaming PC Calculator",
+    "source_url": "https://www.google.com/search?q=how%20much%20vram%20for%20gta%206",
+    "source_question": "how much vram for gta 6",
+    "item_a": "NVIDIA GeForce RTX 4090 24GB",
+    "item_b": "Cloud Gaming Rig RTX 4080 Super",
+    "hw_upfront_cost": 1799.0,
+    "cost_a_per_hr": 0.09,
+    "cost_b_per_hr": 0.75,
+    "speed_multiplier": 1.0,
+    "vram_gb_needed": 16,
+    "verdict": "Anticipating GTA 6 VRAM demands at 1440p/4K points to 16GB as the baseline sweet spot for high-end assets. Buying an RTX 4090 pays off over cloud streaming if you game more than 2,725 total hours.",
+    "affiliate_query": "NVIDIA GeForce RTX 4090 24GB Graphics Card",
+    "reddit_reply": "Leaks and modern AAA trends suggest GTA 6 will easily saturate 12GB to 16GB of VRAM at maximum settings. Use this free hardware cost calculator to see whether building a local rig makes more financial sense than cloud rental services."
   }
 ]
