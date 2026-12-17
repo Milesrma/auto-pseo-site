@@ -6313,5 +6313,21 @@
     "verdict": "Traditional crypto GPU mining yields negligible profit, while hosting an RTX 4090 as an AI compute worker on decentralized clouds generates ~$0.34 net profit per hour after electricity. At this rate, the $2,100 workstation pays off its entire hardware cost in approximately 6,176 hosted hours.",
     "affiliate_query": "NVIDIA GeForce RTX 4090 Founder Edition 24GB",
     "reddit_reply": "Traditional PoW crypto mining on GPUs is essentially dead for profit, but renting out your RTX 4090 as a RunPod community host yields roughly $0.35-$0.45/hr gross. After residential electricity costs, payback on a $2,100 card takes around 6,000 full-load hours\u2014plug your exact kWh rate into our free ROI calculator."
+  },
+  {
+    "slug": "how-much-vram-for-qwen-3-8-27b-local-vs-cloud",
+    "title": "How Much VRAM for Qwen 2.5 27B: Local Rig vs. Cloud A100",
+    "source_url": "https://www.google.com/search?q=how%20much%20vram%20for%20qwen%203.8%2027b",
+    "source_question": "how much vram for qwen 3.8 27b",
+    "item_a": "Dual RTX 3090 48GB VRAM Rig",
+    "item_b": "RunPod NVIDIA A100 80GB Cloud",
+    "hw_upfront_cost": 1550.0,
+    "cost_a_per_hr": 0.15,
+    "cost_b_per_hr": 1.69,
+    "speed_multiplier": 1.3,
+    "vram_gb_needed": 48,
+    "verdict": "Running Qwen 27B locally requires a 48GB VRAM setup costing $1,550 used, with $0.15/hr power draw. At $1.69/hr for cloud A100 rentals, your local dual-GPU machine pays for itself in just 1,006 hours.",
+    "affiliate_query": "NVIDIA RTX 3090 24GB GDDR6X Used GPU",
+    "reddit_reply": "Running a 27B parameter model comfortably requires at least 48GB of VRAM (like a dual RTX 3090 setup) to handle context and weights smoothly. A used local dual-GPU rig costs around $1,550 and breaks even against cloud rentals in about 1,006 hours of runtime."
   }
 ]
