@@ -7245,5 +7245,37 @@
     "verdict": "Pairing a top-tier CPU with an RTX 4090 eliminates PCIe data bottlenecks for local model training and token generation. Your local setup pays for itself after 1,820 hours of heavy AI pipelines versus hourly cloud rentals.",
     "affiliate_query": "AMD Ryzen 9 9950X Desktop Processor",
     "reddit_reply": "To avoid bottlenecking a high-end GPU during AI dataset preprocessing, make sure your CPU has enough PCIe lanes and fast DDR5 memory bandwidth. Building a local rig pays for itself in roughly 1,800 hours compared to renting managed cloud instances."
+  },
+  {
+    "slug": "how-much-vram-for-qwen-3-8-27b-gpu-calculator",
+    "title": "How Much VRAM for Qwen 2.5 27B / Qwen 3.8 27B: Local GPU vs Cloud Cost",
+    "source_url": "https://www.google.com/search?q=how%20much%20vram%20for%20qwen%203.8%2027b",
+    "source_question": "how much vram for qwen 3.8 27b",
+    "item_a": "Dual NVIDIA RTX 3090 48GB",
+    "item_b": "RunPod NVIDIA A100 80GB",
+    "hw_upfront_cost": 1550.0,
+    "cost_a_per_hr": 0.14,
+    "cost_b_per_hr": 1.89,
+    "speed_multiplier": 1.2,
+    "vram_gb_needed": 48,
+    "verdict": "A 27B model quantized at 4-bit or 8-bit requires at least 24GB to 32GB of VRAM, making a dual RTX 3090 setup ($1,550 used) the ultimate budget choice that breaks even against cloud rentals in just 900 hours. Renting cloud instances is only cheaper for sporadic, brief prompting sessions.",
+    "affiliate_query": "NVIDIA GeForce RTX 3090 24GB GDDR6X Used",
+    "reddit_reply": "Running a 27B parameter model comfortably requires a minimum of 24GB VRAM for 4-bit quantization, or 48GB (like a dual RTX 3090 rig) if you want unquantized or higher context execution. You can check our free break-even calculator to see how fast local hardware pays for itself compared to cloud instances."
+  },
+  {
+    "slug": "rtx-4090-vs-rtx-5090-deep-learning-calculator",
+    "title": "RTX 4090 vs RTX 5090: Deep Learning Workstation & Cloud ROI Calculator",
+    "source_url": "https://www.google.com/search?q=rtx%204090%20vs%205090",
+    "source_question": "rtx 4090 vs 5090",
+    "item_a": "NVIDIA GeForce RTX 4090 24GB",
+    "item_b": "NVIDIA GeForce RTX 5090 32GB",
+    "hw_upfront_cost": 1799.0,
+    "cost_a_per_hr": 0.11,
+    "cost_b_per_hr": 0.14,
+    "speed_multiplier": 1.5,
+    "vram_gb_needed": 32,
+    "verdict": "Upgrading from an RTX 4090 to an RTX 5090 nets you an extra 8GB of VRAM and massive tensor core speedups, justifying its higher upfront cost for heavy professional model training. Local execution breaks even against cloud A100 rentals in under 1,000 hours.",
+    "affiliate_query": "NVIDIA GeForce RTX 5090 32GB Workstation",
+    "reddit_reply": "The jump to 32GB VRAM on the RTX 5090 makes it a monster for running larger local LLMs and heavy batch training without hitting out-of-memory errors. Use our free ROI calculator to see how quickly a local flagship rig pays for itself compared to cloud rentals."
   }
 ]
