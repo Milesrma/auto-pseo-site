@@ -7309,5 +7309,21 @@
     "verdict": "The RTX 5090 introduces massive generational speedups and 32GB of VRAM, but commands a steep flagship price tag over the RTX 4090. Upgrading yields a 1.5x performance boost for heavy AI training, with power consumption scaling up to 500W+.",
     "affiliate_query": "NVIDIA GeForce RTX 5090 32GB Graphics Card",
     "reddit_reply": "The RTX 5090 is an absolute beast for deep learning with its 32GB VRAM buffer, but the RTX 4090 remains a stellar value if found discounted. Run your own ROI and token cost numbers through our free upgrade calculator."
+  },
+  {
+    "slug": "fps-calculator-for-gpu-rtx-5080-vs-cloud-pc-calculator",
+    "title": "FPS Calculator for GPU: RTX 5080 Local Rig vs Cloud Gaming PC Cost",
+    "source_url": "https://www.google.com/search?q=fps%20calculator%20for%20gpu",
+    "source_question": "fps calculator for gpu",
+    "item_a": "NVIDIA GeForce RTX 5080 16GB",
+    "item_b": "Shadow PC / Cloud Gaming Rig",
+    "hw_upfront_cost": 1199.0,
+    "cost_a_per_hr": 0.12,
+    "cost_b_per_hr": 1.5,
+    "speed_multiplier": 1.0,
+    "vram_gb_needed": 16,
+    "verdict": "Purchasing an RTX 5080 local gaming rig requires a $1,199 upfront hardware investment with minimal hourly electricity costs, achieving financial parity with a $1.50/hr cloud PC rental in about 860 gaming hours. For heavy daily users, local ownership eliminates recurring subscription fees quickly.",
+    "affiliate_query": "NVIDIA GeForce RTX 5080 16GB GDDR7",
+    "reddit_reply": "An RTX 5080 delivers incredible frame rates at 1440p and 4K, vastly outperforming cloud streaming options in latency and input lag. To see whether buying the card outright beats long-term cloud gaming subscription costs, you can run the numbers through this free break-even calculator."
   }
 ]
