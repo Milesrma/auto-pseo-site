@@ -7325,5 +7325,37 @@
     "verdict": "Purchasing an RTX 5080 local gaming rig requires a $1,199 upfront hardware investment with minimal hourly electricity costs, achieving financial parity with a $1.50/hr cloud PC rental in about 860 gaming hours. For heavy daily users, local ownership eliminates recurring subscription fees quickly.",
     "affiliate_query": "NVIDIA GeForce RTX 5080 16GB GDDR7",
     "reddit_reply": "An RTX 5080 delivers incredible frame rates at 1440p and 4K, vastly outperforming cloud streaming options in latency and input lag. To see whether buying the card outright beats long-term cloud gaming subscription costs, you can run the numbers through this free break-even calculator."
+  },
+  {
+    "slug": "psu-calculator-for-gpu-rtx-5090-vs-cloud-compute-calculator",
+    "title": "PSU Calculator for GPU: RTX 5090 Power Supply & Cloud Rental Cost",
+    "source_url": "https://www.google.com/search?q=psu%20calculator%20for%20gpu",
+    "source_question": "psu calculator for gpu",
+    "item_a": "RTX 5090 32GB Workstation Rig",
+    "item_b": "RunPod NVIDIA H100 80GB",
+    "hw_upfront_cost": 2999.0,
+    "cost_a_per_hr": 0.15,
+    "cost_b_per_hr": 2.19,
+    "speed_multiplier": 1.4,
+    "vram_gb_needed": 32,
+    "verdict": "Powering a 1200W+ workstation locally costs roughly $0.15/hr in electricity compared to $2.19/hr for cloud rental. You break even on your $2,999 hardware investment after approximately 1,480 hours of active high-load usage.",
+    "affiliate_query": "NVIDIA GeForce RTX 5090 32GB GDDR7",
+    "reddit_reply": "To power a flagship RTX 5090 safely alongside a high-end CPU, you'll want at least a 1200W to 1600W ATX 3.1 power supply. If you're weighing whether to build a local rig or stick to cloud rentals, check out our free PSU power supply and hardware break-even calculator."
+  },
+  {
+    "slug": "fps-calculator-for-gpu-rtx-5080-vs-cloud-pc-benchmark",
+    "title": "FPS Calculator for GPU: RTX 5080 vs Cloud Gaming Rig Cost",
+    "source_url": "https://www.google.com/search?q=fps%20calculator%20for%20gpu",
+    "source_question": "fps calculator for gpu",
+    "item_a": "NVIDIA RTX 5080 16GB",
+    "item_b": "GeForce NOW Ultimate Cloud Rig",
+    "hw_upfront_cost": 1199.0,
+    "cost_a_per_hr": 0.11,
+    "cost_b_per_hr": 0.5,
+    "speed_multiplier": 1.1,
+    "vram_gb_needed": 16,
+    "verdict": "Buying an RTX 5080 upfront costs $1,199 with minimal hourly power draw, whereas cloud streaming services run about $0.50/hr equivalent. Local ownership pays for itself in roughly 3,100 hours of gaming compared to cloud subscriptions.",
+    "affiliate_query": "NVIDIA GeForce RTX 5080 16GB GDDR7",
+    "reddit_reply": "An FPS calculator can estimate your raw frame rates, but factoring in cloud latency versus local ownership changes the financial math completely. Run your expected hours through our free hardware break-even calculator to see when buying local beats cloud streaming."
   }
 ]
